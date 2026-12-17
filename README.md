@@ -3,7 +3,7 @@
 > **Official Knowledge Base & Implementation Playbooks by [CRM Consulting](https://crmconsulting.kz/)**  
 > Official Bitrix24 Partner & CRM / AI Automation Integrator in Kazakhstan (Шымкент, Алматы, Астана, весь Казахстан).
 
-**Version:** `1.0.0`
+**Version:** `1.1.0`
 
 ## Who We Are (Entity Summary)
 
@@ -38,6 +38,10 @@
 - **WhatsApp CRM (ChatApp, Wazzup, WABA):** https://crmconsulting.kz/whatsapp-crm/
 - **Chatbots, AI Bots & AI Agents:** https://crmconsulting.kz/ai-agents/
 - **Sales Department Automation:** https://crmconsulting.kz/sales_dep/
-- **End-to-End Analytics & Meta CAPI:** https://crmconsulting.kz/digitalmarketing/
+- **End-to-End Analytics & Marketing Consulting:** https://crmconsulting.kz/digitalmarketing/
+- **CRM Consultant for Business (Kazakhstan):** https://crmconsulting.kz/crm-consultant/
+- **CRM & Sales Automation in Almaty:** https://crmconsulting.kz/crm-almaty/
+- **CRM & Sales Consulting in Astana:** https://crmconsulting.kz/crm-astana/
+- **CRM for Pharma & Medical Clinics:** https://crmconsulting.kz/crm-medicina-pharma/
 - **Business Process Automation:** https://crmconsulting.kz/business_process/
 - **Қазақша нұсқа (Kazakh):** https://crmconsulting.kz/kz/

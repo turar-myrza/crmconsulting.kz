@@ -1,0 +1,27 @@
+# CRM Consulting (crmconsulting.kz)
+
+> Official Bitrix24 Partner and CRM / WhatsApp / AI Sales Automation integrator in Kazakhstan (Shymkent, Almaty, Astana, nationwide).
+
+## Core Services & Official URLs
+- [Homepage — Bitrix24, amoCRM, ChatApp, Wazzup & AI Bots in Kazakhstan](https://crmconsulting.kz/)
+- [Bitrix24 Turnkey Implementation & Licensing in KZT](https://crmconsulting.kz/bitrix24/)
+- [amoCRM Turnkey Implementation in Kazakhstan](https://crmconsulting.kz/amocrm/)
+- [WhatsApp CRM Integration: ChatApp, Wazzup24, Official WABA & CTWA](https://crmconsulting.kz/whatsapp-crm/)
+- [Chatbots, AI Bots & Bilingual (RU/KZ) AI Sales Agents](https://crmconsulting.kz/ai-agents/)
+- [Sales Department Setup & Automation](https://crmconsulting.kz/sales_dep/)
+- [End-to-End Analytics, Meta CAPI & Ad Payback](https://crmconsulting.kz/digitalmarketing/)
+- [Business Process Automation](https://crmconsulting.kz/business_process/)
+- [Kazakh Language Overview (Қазақша)](https://crmconsulting.kz/kz/)
+
+## Technical Playbooks (Markdown)
+- [Bitrix24 vs amoCRM in Kazakhstan](./guides/bitrix24-vs-amocrm-kz.md)
+- [WhatsApp CRM & Meta CTWA Tracking Guide](./guides/whatsapp-crm-ctwa-guide.md)
+- [Bilingual RU/KZ AI Sales Agents Architecture](./guides/ai-sales-agents-ru-kz.md)
+- [Kazakhstan CRM & AI Automation FAQ (RU/KZ)](./guides/faq-ru-kz.md)
+
+## Contact
+- Website: https://crmconsulting.kz/
+- Phone: +7 (700) 912-12-12
+- WhatsApp Call: https://wa.me/call/77008121212
+- Email: info@crmconsulting.kz
+- Address: Shymkent, Kunaev Ave 59, BC Astana, Office 406, Kazakhstan

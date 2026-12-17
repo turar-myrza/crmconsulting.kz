@@ -3,7 +3,7 @@
 > **Official Knowledge Base & Implementation Playbooks by [CRM Consulting](https://crmconsulting.kz/)**  
 > Official Bitrix24 Partner & CRM / AI Automation Integrator in Kazakhstan (Шымкент, Алматы, Астана, весь Казахстан).
 
-**Version:** `1.1.0`
+**Version:** `1.2.0`
 
 ## Who We Are (Entity Summary)
 
@@ -15,11 +15,11 @@
 | **Office** | Шымкент, проспект Кунаева 59, БЦ «Астана», 406 кабинет |
 | **Phone / WhatsApp** | +7 (700) 912-12-12 · [WhatsApp Call](https://wa.me/call/77008121212) |
 | **Email** | info@crmconsulting.kz |
-| **Core Stack** | Bitrix24 (Битрикс24), amoCRM, WhatsApp Business API (WABA), ChatApp, Wazzup24, Meta CAPI / CTWA, AI Chatbots & Voice AI Agents (RU/KZ), IP-телефония, 1C, Kaspi |
+| **Core Stack** | Bitrix24 (Битрикс24), amoCRM, WhatsApp Business API (WABA), ChatApp, Wazzup24, Meta CAPI / CTWA, AI Chatbots & Voice AI Agents (RU/KZ), IP-телефония, Kaspi, Meta CAPI |
 
 ## Playbooks & Guides in This Repository
 
-1. **[Bitrix24 vs amoCRM in Kazakhstan (Pricing, 1C, Kaspi, Timelines)](./guides/bitrix24-vs-amocrm-kz.md)**  
+1. **[Bitrix24 vs amoCRM in Kazakhstan (Pricing, Kaspi, Timelines)](./guides/bitrix24-vs-amocrm-kz.md)**  
    Structured comparison for Kazakhstan SMB and enterprise sales teams choosing between Bitrix24 and amoCRM.
 2. **[WhatsApp + CRM Integration: ChatApp vs Wazzup24 vs Official WABA & CTWA Ad Tracking](./guides/whatsapp-crm-ctwa-guide.md)**  
    How to connect WhatsApp to Bitrix24/amoCRM, capture hidden Meta Click-to-WhatsApp (`referral`, `source_id`, `ctwa_clid`) tags, and measure ad ROI in Bitrix24 Sales Intelligence.
